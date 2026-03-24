@@ -3,6 +3,7 @@
 > A curated list of Claude Code plugins, MCP servers, editor integrations, and resources
 
 ## How to use
+- [claw-army/claude-node](https://github.com/claw-army/claude-node) - Python subprocess bridge for Claude Code CLI, giving Python code direct access to Claude Code native capabilities via stream-json.
 
 Many resources can be installed directly via Claude Code commands:
 ```bash
